@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>تفاصيل الديكور · Details Decoration — تصميم داخلي بتبوك</title>
+<meta name="description" content="تفاصيل الديكور — مكتب تصميم داخلي وتنفيذ ديكور بتبوك. تصميم داخلي، تنفيذ وتركيب، إشراف هندسي، واستشارات بأيدٍ محترفة. تقييم 4.8 على خرائط جوجل.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=El+Messiri:wght@400;500;600;700&family=Tajawal:wght@300;400;500;700&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css" rel="stylesheet">
+<style>
+:root{
+  --ink:#1c1a16; --char:#26231d; --char-d:#16140f; --taupe:#9a8a76; --greige:#b6a690;
+  --gold:#ac8643; --gold-l:#cfac6c; --gold-d:#866425;
+  --cream:#efe9dd; --cream-2:#e6ddcc; --paper:#faf6ee; --ivory:#f5f0e6; --stone:#e6ddce;
+  --muted:#867c6e; --line:rgba(28,26,22,.12);
+  --fa-d:'El Messiri',serif; --fa:'Tajawal',sans-serif;
+  --fl:'Cormorant Garamond',serif; --fu:'Jost',sans-serif;
+  --e1:cubic-bezier(.22,1,.36,1); --e2:cubic-bezier(.65,0,.35,1); --e3:cubic-bezier(.16,1,.3,1); --rad:24px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--fa);background:var(--paper);color:var(--ink);line-height:1.75;overflow-x:hidden;font-weight:400;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body.lock{overflow:hidden}
+::selection{background:var(--gold);color:#fff}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.en{font-family:var(--fu);direction:ltr;unicode-bidi:isolate}
+.fl{font-family:var(--fl);direction:ltr;unicode-bidi:isolate}
+.grain{position:fixed;inset:0;z-index:120;pointer-events:none;opacity:.04;mix-blend-mode:multiply}
+.progress{position:fixed;top:0;right:0;height:3px;width:0;z-index:301;background:linear-gradient(90deg,var(--gold),var(--gold-l),var(--taupe));pointer-events:none}
+
+/* PRELOADER */
+.preload{position:fixed;inset:0;z-index:500;background:var(--char-d);display:grid;place-items:center;transition:opacity .8s var(--e1),visibility .8s}
+.preload.done{opacity:0;visibility:hidden}
+.preload-in{text-align:center;color:#fff;overflow:hidden}
+.preload-mk{font-family:var(--fa-d);font-size:clamp(32px,8vw,68px);font-weight:700;color:#fff;transform:translateY(110%);animation:pUp 1s var(--e3) .15s forwards}
+.preload-en{font-family:var(--fl);font-style:italic;font-size:16px;color:var(--gold-l);letter-spacing:.14em;margin-top:4px;opacity:0;animation:pFade .8s var(--e1) .55s forwards}
+.preload-bar{width:130px;height:2px;background:rgba(255,255,255,.16);margin:22px auto 0;overflow:hidden;border-radius:2px}
+.preload-bar i{display:block;height:100%;width:0;background:var(--gold-l);animation:pBar 1.1s var(--e2) .3s forwards}
+@keyframes pUp{to{transform:none}}@keyframes pFade{to{opacity:1}}@keyframes pBar{to{width:100%}}
+
+/* FLOAT CALL */
+.call-float{position:fixed;bottom:24px;left:24px;z-index:130;width:58px;height:58px;border-radius:50%;
+  background:var(--gold);color:#fff;display:grid;place-items:center;font-size:26px;
+  box-shadow:0 14px 36px -10px rgba(172,134,67,.7);transition:.4s var(--e1);animation:pulse 2.8s infinite}
+.call-float:hover{transform:scale(1.08) translateY(-2px)}
+.call-float::after{content:"اتصل بنا";position:absolute;left:70px;white-space:nowrap;background:var(--char-d);color:#fff;font-family:var(--fa-d);font-size:13px;padding:8px 14px;border-radius:30px;opacity:0;transform:translateX(-8px);transition:.4s var(--e1);pointer-events:none}
+.call-float:hover::after{opacity:1;transform:none}
+@keyframes pulse{0%{box-shadow:0 14px 36px -10px rgba(172,134,67,.7),0 0 0 0 rgba(172,134,67,.4)}70%{box-shadow:0 14px 36px -10px rgba(172,134,67,.7),0 0 0 16px rgba(172,134,67,0)}100%{box-shadow:0 14px 36px -10px rgba(172,134,67,.7),0 0 0 0 rgba(172,134,67,0)}}
+
+/* NAV */
+.nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;justify-content:center;padding:22px 18px;transition:padding .5s var(--e1)}
+.nav.shrink{padding:12px 18px}
+.nav-pill{display:flex;align-items:center;gap:24px;width:min(1180px,100%);background:rgba(250,246,238,.74);
+  backdrop-filter:blur(22px) saturate(1.5);-webkit-backdrop-filter:blur(22px) saturate(1.5);
+  border:1px solid rgba(28,26,22,.08);border-radius:60px;padding:10px 14px 10px 22px;box-shadow:0 16px 46px -24px rgba(22,20,15,.4);transition:.5s var(--e1)}
+.brand{display:flex;align-items:center;gap:12px;margin-inline-end:auto}
+.brand-mk{width:44px;height:44px;border-radius:13px;flex:none;display:grid;place-items:center;background:linear-gradient(150deg,var(--char),var(--char-d));color:var(--gold-l);font-size:24px;box-shadow:inset 0 1px 2px rgba(255,255,255,.12),0 7px 16px -8px rgba(22,20,15,.6)}
+.brand-tx{display:flex;flex-direction:column;line-height:1.06}
+.brand-tx b{font-family:var(--fa-d);font-weight:700;font-size:17px;color:var(--ink)}
+.brand-tx span{font-family:var(--fu);font-size:9px;letter-spacing:.3em;color:var(--gold-d);text-transform:uppercase;font-weight:500}
+.nav-links{display:flex;align-items:center;gap:2px}
+.nav-links a{font-family:var(--fa-d);font-size:15px;color:#4a463e;font-weight:500;padding:9px 13px;border-radius:30px;transition:.35s var(--e1)}
+.nav-links a:hover{color:var(--gold-d);background:rgba(172,134,67,.1)}
+.nav-cta{display:flex;align-items:center;gap:9px;background:var(--char);color:#fff!important;padding:9px 9px 9px 18px!important;border-radius:40px!important}
+.nav-cta:hover{background:var(--char-d)!important}
+.nav-cta i{width:26px;height:26px;border-radius:50%;background:rgba(207,172,108,.26);display:grid;place-items:center;font-size:14px;color:var(--gold-l);transition:.4s var(--e1)}
+.nav-cta:hover i{transform:translateX(-3px) rotate(-12deg)}
+.burger{display:none;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.5);cursor:pointer;position:relative;flex:none}
+.burger span{position:absolute;left:13px;width:20px;height:1.6px;background:var(--ink);border-radius:2px;transition:.45s var(--e1)}
+.burger span:nth-child(1){top:18px}.burger span:nth-child(2){top:24px}.burger span:nth-child(3){top:30px}
+.burger.on span:nth-child(1){top:24px;transform:rotate(45deg)}.burger.on span:nth-child(2){opacity:0}.burger.on span:nth-child(3){top:24px;transform:rotate(-45deg)}
+.overlay{position:fixed;inset:0;z-index:150;background:rgba(22,20,15,.96);backdrop-filter:blur(26px);-webkit-backdrop-filter:blur(26px);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;opacity:0;visibility:hidden;transition:.6s var(--e1)}
+.overlay.on{opacity:1;visibility:visible}
+.overlay a{font-family:var(--fa-d);font-size:clamp(26px,6.5vw,40px);color:var(--cream);font-weight:500;opacity:0;transform:translateY(34px);transition:.7s var(--e1);display:flex;align-items:baseline;gap:14px}
+.overlay a .ix{font-family:var(--fl);font-style:italic;font-size:15px;color:var(--gold-l);direction:ltr}
+.overlay.on a{opacity:1;transform:none}
+.overlay.on a:nth-child(1){transition-delay:.08s}.overlay.on a:nth-child(2){transition-delay:.14s}.overlay.on a:nth-child(3){transition-delay:.2s}.overlay.on a:nth-child(4){transition-delay:.26s}.overlay.on a:nth-child(5){transition-delay:.32s}.overlay.on a:nth-child(6){transition-delay:.38s}
+.overlay-foot{position:absolute;bottom:34px;font-family:var(--fu);font-size:11px;letter-spacing:.26em;color:rgba(239,233,221,.5);text-transform:uppercase}
+
+/* HERO */
+.hero{position:relative;min-height:100dvh;display:flex;align-items:flex-end;padding:0 0 8vh;overflow:hidden}
+.hero-bg{position:absolute;inset:-8% 0;z-index:-2;will-change:transform}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;animation:zoom 24s var(--e1) forwards}
+@keyframes zoom{from{transform:scale(1.14)}to{transform:scale(1)}}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,20,15,.42) 0%,rgba(22,20,15,.12) 34%,rgba(22,20,15,.5) 68%,rgba(18,16,11,.93) 100%)}
+.hero-inner{width:min(1180px,90vw);margin:0 auto;position:relative;z-index:2;color:#fff}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--fa);font-size:13.5px;font-weight:500;color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);padding:8px 18px;border-radius:40px;backdrop-filter:blur(8px);margin-bottom:24px;opacity:0;animation:hUp 1s var(--e3) .2s forwards}
+.hero-eyebrow b{color:var(--gold-l);font-weight:700}
+.hero-eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--gold-l);box-shadow:0 0 10px var(--gold-l)}
+.hero h1{font-family:var(--fa-d);font-weight:700;line-height:1.02;font-size:clamp(48px,9vw,124px);letter-spacing:-.01em;text-shadow:0 28px 80px rgba(0,0,0,.45);opacity:0;animation:hUp 1.1s var(--e3) .32s forwards}
+.hero h1 .en{display:block;font-family:var(--fl);font-style:italic;font-weight:500;font-size:clamp(20px,3.4vw,40px);letter-spacing:.14em;color:var(--gold-l);margin-top:10px;text-shadow:none}
+.hero .lede{font-size:clamp(16px,2vw,20px);max-width:560px;color:rgba(255,255,255,.9);font-weight:300;margin:22px 0 34px;opacity:0;animation:hUp 1.1s var(--e3) .46s forwards}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;opacity:0;animation:hUp 1.1s var(--e3) .58s forwards}
+@keyframes hUp{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+.btn{display:inline-flex;align-items:center;gap:13px;font-family:var(--fa-d);font-weight:600;font-size:15.5px;padding:13px 14px 13px 26px;border-radius:46px;cursor:pointer;border:none;transition:.45s var(--e1)}
+.btn i{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:17px;transition:.45s var(--e1)}
+.btn-light{background:#fff;color:var(--char-d)}.btn-light i{background:var(--gold);color:#fff}
+.btn-light:hover{transform:translateY(-3px);box-shadow:0 18px 40px -16px rgba(0,0,0,.5)}.btn-light:hover i{transform:translateX(-4px) rotate(-12deg)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.34)}.btn-ghost i{background:rgba(255,255,255,.18);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-3px)}.btn-ghost:hover i{transform:translateX(-4px)}
+.hero-rate{position:absolute;bottom:8vh;left:max(5vw,28px);z-index:2;display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(10px);padding:11px 18px;border-radius:40px;opacity:0;animation:hUp 1s var(--e3) .7s forwards}
+.hero-rate .st{display:flex;gap:2px;color:var(--gold-l);font-size:13px}
+.hero-rate b{font-family:var(--fl);font-size:20px;color:#fff}
+.hero-rate span{font-family:var(--fu);font-size:11px;color:rgba(255,255,255,.7)}
+.scroll-hint{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);z-index:3;display:flex;flex-direction:column;align-items:center;gap:7px;color:rgba(255,255,255,.65);font-family:var(--fu);font-size:10px;letter-spacing:.3em}
+.scroll-hint .ln{width:1px;height:38px;background:linear-gradient(rgba(255,255,255,.7),transparent);animation:drop 1.9s var(--e2) infinite}
+@keyframes drop{0%{transform:scaleY(0);transform-origin:top}45%{transform:scaleY(1);transform-origin:top}55%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* MARQUEE */
+.marq{background:var(--char-d);color:#fff;padding:17px 0;overflow:hidden;border-block:1px solid rgba(207,172,108,.2)}
+.marq-track{display:flex;align-items:center;gap:42px;width:max-content;animation:scroll 34s linear infinite}
+.marq-track .tk{font-family:var(--fa-d);font-weight:500;font-size:20px;color:#fff;white-space:nowrap;opacity:.95}
+.marq-track .tk.en{font-family:var(--fl);font-style:italic;font-weight:500;font-size:24px;letter-spacing:.04em;color:var(--gold-l)}
+.marq-track .sep{color:var(--taupe);font-size:12px;flex:none}
+@keyframes scroll{to{transform:translateX(50%)}}
+
+/* SECTIONS */
+.wrap{width:min(1180px,90vw);margin:0 auto}
+.pad{padding:clamp(84px,12vh,150px) 0}
+.s-head{display:flex;flex-direction:column;align-items:center;text-align:center;margin-bottom:62px}
+.tag{display:inline-flex;align-items:center;gap:8px;font-family:var(--fa);font-size:13px;font-weight:600;color:var(--gold-d);padding:7px 17px;border:1px solid rgba(172,134,67,.32);border-radius:40px;margin-bottom:22px}
+.tag i{font-size:15px}
+.s-head h2{font-family:var(--fa-d);font-weight:700;font-size:clamp(34px,5.4vw,62px);line-height:1.06;color:var(--ink)}
+.s-head h2 em{font-family:var(--fa-d);font-style:normal;font-weight:500;color:var(--gold-d)}
+.s-head p{max-width:580px;color:var(--muted);margin-top:16px;font-size:16.5px;font-weight:300}
+
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:64px;align-items:center}
+.about-tx .tag{margin-bottom:24px}
+.about-tx h2{font-family:var(--fa-d);font-weight:700;font-size:clamp(32px,4.4vw,52px);line-height:1.12;color:var(--ink);margin-bottom:22px}
+.about-tx h2 em{font-family:var(--fa-d);font-style:normal;font-weight:500;color:var(--gold-d)}
+.about-tx p{color:#4a463e;margin-bottom:18px;font-size:16.5px;font-weight:300}
+.about-tx p b{font-weight:500;color:var(--ink)}
+.counters{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}
+.cnt{background:var(--cream);border:1px solid var(--line);border-radius:18px;padding:20px 12px;text-align:center}
+.cnt b{display:block;font-family:var(--fl);font-size:clamp(28px,3.4vw,40px);color:var(--gold-d);line-height:1;font-weight:600;direction:ltr}
+.cnt span{font-family:var(--fa-d);font-size:12.5px;color:var(--muted);margin-top:8px;display:block;font-weight:500}
+.about-media{position:relative}
+.frame{position:relative;background:var(--cream);border:1px solid var(--line);border-radius:30px;padding:9px;box-shadow:0 38px 76px -40px rgba(22,20,15,.42)}
+.frame img{border-radius:22px;width:100%;height:580px;object-fit:cover}
+.frame .badge{position:absolute;bottom:-22px;left:24px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 20px;display:flex;align-items:center;gap:13px;box-shadow:0 18px 42px -20px rgba(22,20,15,.4)}
+.frame .badge i{width:42px;height:42px;border-radius:12px;background:var(--char);color:var(--gold-l);display:grid;place-items:center;font-size:21px}
+.frame .badge b{font-family:var(--fa-d);font-size:15px;color:var(--ink);display:block;font-weight:600}
+.frame .badge span{font-family:var(--fu);font-size:11px;color:var(--muted);letter-spacing:.05em}
+.about-chip{position:absolute;top:-18px;right:-18px;width:112px;height:112px;border-radius:50%;background:var(--gold);color:#fff;display:grid;place-items:center;text-align:center;rotate:8deg;box-shadow:0 18px 40px -18px rgba(134,100,37,.7);z-index:2}
+.about-chip span{font-family:var(--fa-d);font-size:13px;font-weight:600;line-height:1.3}
+@media(max-width:980px){.about-chip{display:none}}
+
+/* SERVICES */
+.services{background:linear-gradient(180deg,var(--cream),var(--cream-2))}
+.srv-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.srv{background:var(--paper);border:1px solid var(--line);border-radius:var(--rad);padding:38px 34px;transition:.5s var(--e1);position:relative;overflow:hidden;display:flex;gap:24px;align-items:flex-start}
+.srv::before{content:"";position:absolute;top:0;right:0;width:100%;height:3px;background:linear-gradient(90deg,var(--gold),var(--taupe));transform:scaleX(0);transform-origin:right;transition:.6s var(--e1)}
+.srv:hover{transform:translateY(-8px);box-shadow:0 30px 60px -32px rgba(22,20,15,.3)}
+.srv:hover::before{transform:scaleX(1)}
+.srv-ic{width:64px;height:64px;border-radius:18px;flex:none;display:grid;place-items:center;font-size:30px;background:linear-gradient(150deg,rgba(172,134,67,.16),rgba(154,138,118,.14));color:var(--gold-d)}
+.srv h3{font-family:var(--fa-d);font-weight:600;font-size:23px;color:var(--ink);margin-bottom:4px}
+.srv h3 .se{font-family:var(--fl);font-style:italic;font-weight:500;font-size:15px;color:var(--gold-d);display:block}
+.srv p{color:var(--muted);font-size:15.5px;font-weight:300;margin-top:10px}
+
+/* PROCESS */
+.proc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.step{text-align:center;position:relative}
+.step-n{width:74px;height:74px;border-radius:50%;margin:0 auto 20px;display:grid;place-items:center;
+  font-family:var(--fl);font-size:30px;font-weight:600;color:var(--gold-d);background:var(--cream);border:1px solid var(--line);direction:ltr}
+.step h3{font-family:var(--fa-d);font-weight:600;font-size:20px;color:var(--ink);margin-bottom:8px}
+.step p{color:var(--muted);font-size:14.5px;font-weight:300}
+.step:not(:last-child)::after{content:"";position:absolute;top:37px;left:-10px;width:calc(100% - 54px);height:1px;
+  background:repeating-linear-gradient(90deg,var(--line) 0 6px,transparent 6px 12px)}
+
+/* PORTFOLIO */
+.work{background:var(--char-d);color:#fff;position:relative;overflow:hidden}
+.work::after{content:"تفاصيل";position:absolute;bottom:-4%;right:-1%;font-family:var(--fa-d);font-weight:700;font-size:22vw;color:rgba(255,255,255,.04);pointer-events:none;line-height:.8}
+.work .s-head h2{color:#fff}.work .s-head h2 em{color:var(--gold-l)}
+.work .tag{color:var(--gold-l);border-color:rgba(207,172,108,.4)}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:240px;gap:16px;position:relative;z-index:2}
+.gal figure{overflow:hidden;border-radius:20px;position:relative;cursor:pointer;border:1px solid rgba(255,255,255,.1);background:#000}
+.gal img{width:100%;height:100%;object-fit:cover;transition:1.1s var(--e1);opacity:.94}
+.gal figure:hover img{transform:scale(1.08);opacity:1}
+.gal figure .cap{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:24px;background:linear-gradient(transparent 45%,rgba(18,16,11,.86));opacity:0;transition:.5s var(--e1)}
+.gal figure:hover .cap{opacity:1}
+.gal .cap .n{font-family:var(--fu);font-size:10.5px;letter-spacing:.22em;color:var(--gold-l);text-transform:uppercase;margin-bottom:5px}
+.gal .cap h4{font-family:var(--fa-d);font-weight:600;font-size:19px}
+.g-tall{grid-row:span 2}.g-wide{grid-column:span 2}
+.work-cta{text-align:center;margin-top:48px;position:relative;z-index:2}
+.work-cta .btn-light{background:var(--gold);color:var(--char-d)}.work-cta .btn-light i{background:var(--char-d);color:var(--gold-l)}
+
+/* WHY */
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.why{background:var(--paper);border:1px solid var(--line);border-radius:var(--rad);padding:32px 26px;text-align:center;transition:.5s var(--e1)}
+.why:hover{transform:translateY(-6px);box-shadow:0 28px 56px -32px rgba(22,20,15,.28)}
+.why-ic{width:60px;height:60px;border-radius:16px;margin:0 auto 18px;display:grid;place-items:center;font-size:28px;background:linear-gradient(150deg,rgba(172,134,67,.16),rgba(154,138,118,.14));color:var(--gold-d)}
+.why h3{font-family:var(--fa-d);font-weight:600;font-size:19px;color:var(--ink);margin-bottom:8px}
+.why p{color:var(--muted);font-size:14px;font-weight:300}
+
+/* TESTIMONIALS */
+.test{background:linear-gradient(180deg,var(--ivory),var(--cream))}
+.test-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.tcard{background:var(--paper);border:1px solid var(--line);border-radius:var(--rad);padding:32px 28px;display:flex;flex-direction:column}
+.tcard .qm{font-family:var(--fl);font-size:50px;color:var(--gold-l);line-height:.4;margin-bottom:14px}
+.tcard p{color:#46423a;font-size:15.5px;font-weight:300;flex:1}
+.tcard .who{display:flex;align-items:center;gap:12px;margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
+.tcard .av{width:42px;height:42px;border-radius:50%;background:linear-gradient(150deg,var(--gold),var(--gold-d));color:#fff;display:grid;place-items:center;font-family:var(--fl);font-size:20px;font-weight:600}
+.tcard .who b{font-family:var(--fa-d);font-size:15px;color:var(--ink);display:block;font-weight:600}
+.tcard .who .st{color:var(--gold);font-size:11px;letter-spacing:1px}
+
+/* CONTACT */
+.contact{background:var(--char-d);color:#fff;position:relative;overflow:hidden}
+.contact::before{content:"";position:absolute;top:-26%;left:-12%;width:60%;height:84%;background:radial-gradient(circle,rgba(172,134,67,.16),transparent 66%);pointer-events:none}
+.ct-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;position:relative;z-index:2}
+.ct-tx h2{font-family:var(--fa-d);font-weight:700;font-size:clamp(34px,5vw,56px);line-height:1.06;margin-bottom:20px;color:#fff}
+.ct-tx h2 em{font-family:var(--fa-d);font-style:normal;font-weight:500;color:var(--gold-l)}
+.ct-tx>p{color:rgba(255,255,255,.74);font-weight:300;margin-bottom:30px;max-width:440px}
+.ct-rows{display:flex;flex-direction:column;gap:4px}
+.ct-row{display:flex;align-items:center;gap:18px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.ct-row .ic{width:50px;height:50px;border-radius:14px;flex:none;display:grid;place-items:center;font-size:23px;background:rgba(255,255,255,.07);color:var(--gold-l)}
+.ct-row .d b{font-family:var(--fa-d);font-size:13px;color:rgba(255,255,255,.55);display:block;font-weight:500}
+.ct-row .d span{font-family:var(--fl);font-size:21px;color:#fff;direction:ltr;unicode-bidi:plaintext}
+.ct-row .d .ar{font-family:var(--fa);font-size:16.5px;direction:rtl}
+.ct-card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:var(--rad);padding:14px;backdrop-filter:blur(6px)}
+.ct-card img{border-radius:18px;width:100%;height:430px;object-fit:cover}
+.ct-card .cc-foot{display:flex;align-items:center;justify-content:space-between;padding:18px 12px 8px}
+.ct-card .cc-foot b{font-family:var(--fa-d);font-size:16px}
+.ct-card .cc-foot .hrs{font-family:var(--fu);font-size:11px;color:var(--gold-l);letter-spacing:.06em}
+
+/* FOOTER */
+footer{background:#100e0a;color:#fff;padding:70px 0 36px;text-align:center}
+.f-mk{width:60px;height:60px;border-radius:16px;margin:0 auto 22px;display:grid;place-items:center;background:linear-gradient(150deg,var(--char),var(--char-d));font-size:26px;color:var(--gold-l);box-shadow:inset 0 1px 3px rgba(255,255,255,.12)}
+footer h3{font-family:var(--fa-d);font-size:28px;font-weight:700;margin-bottom:2px}
+footer .f-en{font-family:var(--fl);font-style:italic;color:var(--gold-l);font-size:17px;margin-bottom:26px}
+.f-links{display:flex;gap:24px;justify-content:center;flex-wrap:wrap;margin-bottom:30px}
+.f-links a{font-family:var(--fa-d);font-size:14.5px;color:rgba(255,255,255,.66);transition:.3s}
+.f-links a:hover{color:var(--gold-l)}
+.f-line{width:100%;max-width:480px;height:1px;background:rgba(255,255,255,.13);margin:0 auto 24px}
+footer small{color:rgba(255,255,255,.5);font-family:var(--fa);font-size:13px;font-weight:300;line-height:2}
+
+/* LIGHTBOX */
+.lb{position:fixed;inset:0;z-index:250;background:rgba(18,16,11,.96);display:flex;align-items:center;justify-content:center;padding:30px;opacity:0;visibility:hidden;transition:.5s var(--e1)}
+.lb.on{opacity:1;visibility:visible}
+.lb img{max-width:92vw;max-height:88vh;border-radius:16px;transform:scale(.92);transition:.5s var(--e1)}
+.lb.on img{transform:scale(1)}
+.lb-x{position:absolute;top:26px;right:26px;width:52px;height:52px;border-radius:50%;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);color:#fff;font-size:24px;cursor:pointer;display:grid;place-items:center}
+
+/* REVEAL */
+.rv{opacity:0;transform:translateY(46px);filter:blur(8px);transition:opacity 1s var(--e1),transform 1s var(--e1),filter 1s var(--e1)}
+.rv.in{opacity:1;transform:none;filter:none}
+.rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}.rv.d3{transition-delay:.3s}
+
+@media(max-width:980px){
+  .nav-links{display:none}.burger{display:block}
+  .about-grid,.ct-grid{grid-template-columns:1fr;gap:44px}
+  .frame img{height:460px}
+  .srv-grid{grid-template-columns:1fr}
+  .proc-grid{grid-template-columns:repeat(2,1fr);gap:30px 20px}
+  .step:not(:last-child)::after{display:none}
+  .why-grid{grid-template-columns:repeat(2,1fr)}
+  .gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:200px}
+  .test-grid{grid-template-columns:1fr}
+}
+@media(max-width:620px){
+  .nav-pill{padding:9px 9px 9px 16px}.brand-tx b{font-size:15px}
+  .hero{padding-bottom:11vh}.hero h1{font-size:clamp(40px,11vw,68px)}
+  .hero-rate{left:50%;transform:translateX(-50%)}
+  .counters{grid-template-columns:1fr}
+  .why-grid{grid-template-columns:1fr}
+  .gal{grid-template-columns:1fr}.gal{grid-auto-rows:230px}.g-wide{grid-column:span 1}.g-tall{grid-row:span 1}
+  .srv{padding:30px 26px;gap:18px}
+  .frame img{height:380px}.ct-card img{height:330px}
+  .btn{font-size:14.5px;padding:12px 13px 12px 22px}.hero-cta{width:100%}
+  .call-float{width:54px;height:54px;font-size:24px;bottom:18px;left:18px}
+}
+</style>
+</head>
+<body>
+<svg class="grain"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg>
+<div class="progress" id="progress"></div>
+<a class="call-float" href="tel:0144290020" aria-label="اتصل بنا"><i class="ph-fill ph-phone"></i></a>
+
+<!-- PRELOADER -->
+<div class="preload" id="preload"><div class="preload-in">
+  <div class="preload-mk">تفاصيل الديكور</div>
+  <div class="preload-en">Details Decoration</div>
+  <div class="preload-bar"><i></i></div>
+</div></div>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <div class="nav-pill">
+    <a href="#home" class="brand">
+      <span class="brand-mk"><i class="ph ph-squares-four"></i></span>
+      <span class="brand-tx"><b>تفاصيل الديكور</b><span>Details Decoration</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="#about">عن المكتب</a>
+      <a href="#services">خدماتنا</a>
+      <a href="#work">أعمالنا</a>
+      <a href="#testimonials">آراء العملاء</a>
+      <a href="#contact" class="nav-cta">تواصل معنا<i class="ph ph-arrow-left"></i></a>
+    </div>
+    <button class="burger" id="burger" aria-label="القائمة"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- OVERLAY -->
+<div class="overlay" id="overlay">
+  <a href="#home">الرئيسية<span class="ix">01</span></a>
+  <a href="#about">عن المكتب<span class="ix">02</span></a>
+  <a href="#services">خدماتنا<span class="ix">03</span></a>
+  <a href="#work">أعمالنا<span class="ix">04</span></a>
+  <a href="#testimonials">آراء العملاء<span class="ix">05</span></a>
+  <a href="#contact">تواصل معنا<span class="ix">06</span></a>
+  <div class="overlay-foot">Details Decoration · تبوك</div>
+</div>
+
+<!-- HERO -->
+<header class="hero" id="home">
+  <div class="hero-bg" id="heroBg"><img src="img/hero.jpg" alt="تصميم داخلي فاخر من تفاصيل الديكور"></div>
+  <div class="hero-inner">
+    <span class="hero-eyebrow"><span class="dot"></span> مكتب تصميم داخلي وتنفيذ ديكور · <b>تبوك</b></span>
+    <h1>تفاصيل الديكور<span class="en">Details Decoration</span></h1>
+    <p class="lede">نُحوّل مساحتك إلى تحفةٍ تليق بك — تصميم داخلي، تنفيذ وتركيب، وإشراف هندسي بأيدٍ محترفة. <span class="en">The details that make the difference.</span></p>
+    <div class="hero-cta">
+      <a href="#work" class="btn btn-light">شاهد أعمالنا<i class="ph ph-images"></i></a>
+      <a href="#contact" class="btn btn-ghost">احصل على استشارة<i class="ph ph-arrow-left"></i></a>
+    </div>
+  </div>
+  <div class="hero-rate">
+    <span class="st"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></span>
+    <b class="fl">4.8</b><span>تقييم العملاء على جوجل</span>
+  </div>
+  <div class="scroll-hint"><span>SCROLL</span><span class="ln"></span></div>
+</header>
+
+<!-- MARQUEE -->
+<div class="marq">
+  <div class="marq-track">
+    <span class="tk en">Details Decoration</span><span class="sep">✦</span>
+    <span class="tk">تصميم داخلي</span><span class="sep">✦</span>
+    <span class="tk">تنفيذ وتركيب</span><span class="sep">✦</span>
+    <span class="tk">إشراف هندسي</span><span class="sep">✦</span>
+    <span class="tk">استشارات</span><span class="sep">✦</span>
+    <span class="tk en">Details Decoration</span><span class="sep">✦</span>
+    <span class="tk">تصميم داخلي</span><span class="sep">✦</span>
+    <span class="tk">تنفيذ وتركيب</span><span class="sep">✦</span>
+    <span class="tk">إشراف هندسي</span><span class="sep">✦</span>
+    <span class="tk">استشارات</span><span class="sep">✦</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="pad" id="about">
+  <div class="wrap about-grid">
+    <div class="about-media rv">
+      <div class="about-chip"><span>التفاصيل<br>تصنع الفرق</span></div>
+      <div class="frame">
+        <img src="img/showroom.jpg" alt="معرض تفاصيل الديكور">
+        <div class="badge"><i class="ph-fill ph-ruler"></i>
+          <div><b>مكتب هندسي معتمد</b><span>INTERIOR DESIGN STUDIO</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="about-tx rv d1">
+      <span class="tag"><i class="ph ph-squares-four"></i> عن المكتب</span>
+      <h2>نُصمّم ونُنفّذ <em>بأدقّ التفاصيل</em></h2>
+      <p><b>تفاصيل الديكور</b> مكتب هندسي متخصّص في التصميم الداخلي وتنفيذ الديكور بتبوك. نجمع بين الرؤية الجمالية والدقة الهندسية لنحوّل أفكارك إلى مساحاتٍ تنبض بالأناقة.</p>
+      <p>فريقٌ متكامل من المهندسين والمصممين يرافقك من <b>أول استشارة حتى التسليم</b> — بإتقانٍ والتزامٍ بالمواعيد، وهذا ما منحنا تقييم <b>٤.٨</b> وثقة مئات العملاء.</p>
+      <div class="counters">
+        <div class="cnt"><b data-count="4.8" data-dec="1">0</b><span>تقييم العملاء</span></div>
+        <div class="cnt"><b data-count="412">0</b><span>تقييم موثّق على جوجل</span></div>
+        <div class="cnt"><b data-count="5.6" data-dec="1" data-suffix="K">0</b><span>متابع على إنستقرام</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services pad" id="services">
+  <div class="wrap">
+    <div class="s-head rv">
+      <span class="tag"><i class="ph ph-stack"></i> خدماتنا</span>
+      <h2>حلولٌ <em>متكاملة</em></h2>
+      <p>من الفكرة إلى التسليم، نقدّم كل ما تحتاجه مساحتك تحت سقفٍ واحد.</p>
+    </div>
+    <div class="srv-grid">
+      <div class="srv rv">
+        <div class="srv-ic"><i class="ph ph-pen-nib"></i></div>
+        <div><h3>التصميم الداخلي<span class="se">Interior Design</span></h3>
+          <p>تصاميم ثلاثية الأبعاد لمساحاتك السكنية والتجارية، باختيارٍ دقيق للخامات والألوان يعكس ذوقك.</p></div>
+      </div>
+      <div class="srv rv d1">
+        <div class="srv-ic"><i class="ph ph-hammer"></i></div>
+        <div><h3>التنفيذ والتركيب<span class="se">Execution</span></h3>
+          <p>تنفيذ كامل للديكور بأيدي عمالة ماهرة، بدقةٍ في التركيب والتشطيب تطابق التصميم تماماً.</p></div>
+      </div>
+      <div class="srv rv">
+        <div class="srv-ic"><i class="ph ph-hard-hat"></i></div>
+        <div><h3>الإشراف الهندسي<span class="se">Supervision</span></h3>
+          <p>متابعة هندسية دورية لكل مرحلة، تضمن جودة العمل والالتزام بالمواعيد حتى آخر تفصيلة.</p></div>
+      </div>
+      <div class="srv rv d1">
+        <div class="srv-ic"><i class="ph ph-chats-circle"></i></div>
+        <div><h3>الاستشارات<span class="se">Consultations</span></h3>
+          <p>استشارات تصميمية وهندسية تساعدك على اتخاذ القرار الأمثل لمساحتك وميزانيتك.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="pad">
+  <div class="wrap">
+    <div class="s-head rv">
+      <span class="tag"><i class="ph ph-path"></i> كيف نعمل</span>
+      <h2>رحلةٌ من <em>أربع خطوات</em></h2>
+      <p>عمليةٌ واضحة ومنظّمة تأخذك من الفكرة إلى مساحةٍ جاهزة.</p>
+    </div>
+    <div class="proc-grid">
+      <div class="step rv"><div class="step-n">01</div><h3>الاستشارة</h3><p>نستمع لرؤيتك ونزور الموقع لفهم احتياجاتك ومساحتك.</p></div>
+      <div class="step rv d1"><div class="step-n">02</div><h3>التصميم</h3><p>نقدّم تصاميم ثلاثية الأبعاد بخامات وألوان مختارة بعناية.</p></div>
+      <div class="step rv d2"><div class="step-n">03</div><h3>التنفيذ</h3><p>ننفّذ الديكور بدقة مع إشرافٍ هندسي على كل مرحلة.</p></div>
+      <div class="step rv d3"><div class="step-n">04</div><h3>التسليم</h3><p>نسلّم العمل في موعده بأبهى صورة تطابق ما اخترته.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section class="work pad" id="work">
+  <div class="wrap">
+    <div class="s-head rv">
+      <span class="tag"><i class="ph ph-images"></i> أعمالنا</span>
+      <h2>من <em>أعمالنا</em></h2>
+      <p>لمحةٌ من مشاريعنا — والمزيد على حسابنا في إنستقرام.</p>
+    </div>
+    <div class="gal rv">
+      <figure class="g-tall g-wide" data-img="img/hero.jpg"><img src="img/hero.jpg" alt="تصميم مدخل فاخر">
+        <div class="cap"><div class="n">Entrance</div><h4>مدخلٌ بلمسة فاخرة</h4></div></figure>
+      <figure data-img="img/room.jpg"><img src="img/room.jpg" alt="تصميم غرفة">
+        <div class="cap"><div class="n">Living</div><h4>جدران وإضاءة</h4></div></figure>
+      <figure data-img="img/board.jpg"><img src="img/board.jpg" alt="لوحة تصميم غرفة نوم">
+        <div class="cap"><div class="n">Mood Board</div><h4>تصميم غرفة نوم</h4></div></figure>
+      <figure class="g-wide" data-img="img/showroom.jpg"><img src="img/showroom.jpg" alt="معرض الخامات">
+        <div class="cap"><div class="n">Showroom</div><h4>معرض الخامات</h4></div></figure>
+      <figure data-img="img/storefront.jpg"><img src="img/storefront.jpg" alt="مكتب تفاصيل الديكور">
+        <div class="cap"><div class="n">Studio</div><h4>مكتبنا في تبوك</h4></div></figure>
+    </div>
+    <div class="work-cta rv d1">
+      <a href="https://www.instagram.com/decorationdetails.s/" target="_blank" rel="noopener" class="btn btn-light">شاهد المزيد على إنستقرام<i class="ph ph-instagram-logo"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="pad">
+  <div class="wrap">
+    <div class="s-head rv">
+      <span class="tag"><i class="ph ph-seal-check"></i> لماذا نحن</span>
+      <h2>ثقةٌ تستحقها <em>مساحتك</em></h2>
+      <p>ما يقوله عملاؤنا عنّا، نلتزم به في كل مشروع.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why rv"><div class="why-ic"><i class="ph ph-medal"></i></div><h3>إتقانٌ في العمل</h3><p>تنفيذ دقيق ونظيف يطابق التصميم المختار تماماً.</p></div>
+      <div class="why rv d1"><div class="why-ic"><i class="ph ph-clock-countdown"></i></div><h3>دقة المواعيد</h3><p>التزامٌ بالجدول الزمني وتسليمٌ في الموعد المتفق عليه.</p></div>
+      <div class="why rv d2"><div class="why-ic"><i class="ph ph-users-three"></i></div><h3>فريق متكامل</h3><p>مهندسون ومصممون وفنيون يرافقونك في كل خطوة.</p></div>
+      <div class="why rv d3"><div class="why-ic"><i class="ph ph-hand-heart"></i></div><h3>تعاملٌ راقٍ</h3><p>خدمة عملاء متابِعة ومتجاوبة من أول لقاء حتى التسليم.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="test pad" id="testimonials">
+  <div class="wrap">
+    <div class="s-head rv">
+      <span class="tag"><i class="ph ph-star"></i> آراء العملاء</span>
+      <h2>قالوا <em>عنّا</em></h2>
+      <p>تقييماتٌ حقيقية من عملائنا على خرائط جوجل.</p>
+    </div>
+    <div class="test-grid">
+      <div class="tcard rv">
+        <div class="qm">”</div>
+        <p>الشغل متقن جدًا، والعمّال محترمين ومتعاونين مع كل التوجيهات، والنتيجة ممتازة نفس التصميم اللي اخترته.</p>
+        <div class="who"><div class="av">F</div><div><b>Fatimah M</b><span class="st">★★★★★</span></div></div>
+      </div>
+      <div class="tcard rv d1">
+        <div class="qm">”</div>
+        <p>ما شاء الله شغلهم بطل، والتميّز عندهم في دقة المواعيد والدقة في التركيب. شكراً لفريق العمل المتميّز.</p>
+        <div class="who"><div class="av">B</div><div><b>Badar Aleid</b><span class="st">★★★★★</span></div></div>
+      </div>
+      <div class="tcard rv d2">
+        <div class="qm">”</div>
+        <p>طاقمٌ متكامل، فهموا التفاصيل بكل احترافية وصمّموا تصميماً يليق بالمكان ونفس الأفكار اللي أبيها، وسريعين جداً بالتركيب.</p>
+        <div class="who"><div class="av">M</div><div><b>Mashael</b><span class="st">★★★★★</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact pad" id="contact">
+  <div class="wrap ct-grid">
+    <div class="ct-tx rv">
+      <span class="tag"><i class="ph ph-phone-call"></i> تواصل معنا</span>
+      <h2>لنبدأ <em>مشروعك</em></h2>
+      <p>تواصل معنا للاستشارة أو زُر مكتبنا في حي المصيف بتبوك — يسعدنا تحويل فكرتك إلى واقع.</p>
+      <div class="ct-rows">
+        <a class="ct-row" href="tel:0144290020">
+          <div class="ic"><i class="ph-fill ph-phone"></i></div>
+          <div class="d"><b>اتصل بنا</b><span>014 429 0020</span></div>
+        </a>
+        <a class="ct-row" href="https://www.instagram.com/decorationdetails.s/" target="_blank" rel="noopener">
+          <div class="ic"><i class="ph-fill ph-instagram-logo"></i></div>
+          <div class="d"><b>تابع أعمالنا</b><span>@decorationdetails.s</span></div>
+        </a>
+        <div class="ct-row">
+          <div class="ic"><i class="ph-fill ph-clock"></i></div>
+          <div class="d"><b>ساعات العمل</b><span class="ar">يومياً · حتى ١٠ مساءً</span></div>
+        </div>
+        <a class="ct-row" href="https://www.google.com/maps/place/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84+%D8%A7%D9%84%D8%AF%D9%8A%D9%83%D9%88%D8%B1+Decoration+details/@28.4395556,36.5405114,17z" target="_blank" rel="noopener">
+          <div class="ic"><i class="ph-fill ph-map-pin"></i></div>
+          <div class="d"><b>الموقع</b><span class="ar">شارع خالد بن الوليد · المصيف · تبوك</span></div>
+        </a>
+      </div>
+    </div>
+    <div class="ct-card rv d1">
+      <img src="img/storefront.jpg" alt="مكتب تفاصيل الديكور بتبوك">
+      <div class="cc-foot"><b>تفاصيل الديكور</b><span class="hrs">DETAILS DECORATION · TABUK</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="f-mk"><i class="ph ph-squares-four"></i></div>
+  <h3>تفاصيل الديكور</h3>
+  <div class="f-en">Details Decoration · Tabuk</div>
+  <div class="f-links">
+    <a href="#about">عن المكتب</a>
+    <a href="#services">خدماتنا</a>
+    <a href="#work">أعمالنا</a>
+    <a href="#testimonials">آراء العملاء</a>
+    <a href="#contact">تواصل</a>
+  </div>
+  <div class="f-line"></div>
+  <small>© ٢٠٢٦ تفاصيل الديكور Details Decoration — جميع الحقوق محفوظة<br>صُمّم بعناية · الصور والمعلومات من الحسابات الرسمية على خرائط جوجل وإنستقرام</small>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lb" id="lb"><button class="lb-x" id="lbx"><i class="ph ph-x"></i></button><img id="lbimg" src="" alt=""></div>
+
+<script>
+addEventListener('load',()=>setTimeout(()=>document.getElementById('preload').classList.add('done'),850));
+setTimeout(()=>document.getElementById('preload').classList.add('done'),2600);
+const nav=document.getElementById('nav'),prog=document.getElementById('progress'),heroBg=document.getElementById('heroBg');
+let ticking=false;
+function onScroll(){if(ticking)return;ticking=true;requestAnimationFrame(()=>{
+  const y=scrollY;nav.classList.toggle('shrink',y>40);
+  const h=document.documentElement.scrollHeight-innerHeight;prog.style.width=(h>0?(y/h)*100:0)+'%';
+  if(heroBg&&y<innerHeight)heroBg.style.transform='translateY('+(y*0.16)+'px)';ticking=false;});}
+addEventListener('scroll',onScroll,{passive:true});
+const burger=document.getElementById('burger'),ov=document.getElementById('overlay');
+const toggle=()=>{const on=!ov.classList.contains('on');burger.classList.toggle('on',on);ov.classList.toggle('on',on);document.body.classList.toggle('lock',on);};
+burger.onclick=toggle;ov.querySelectorAll('a').forEach(a=>a.onclick=toggle);
+const rv=document.querySelectorAll('.rv');
+const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:0,rootMargin:'0px 0px -8% 0px'});
+rv.forEach(el=>io.observe(el));
+function safety(){const h=innerHeight;rv.forEach(el=>{if(el.getBoundingClientRect().top<h*0.96)el.classList.add('in');});}
+addEventListener('load',()=>{safety();setTimeout(safety,400);});
+addEventListener('scroll',safety,{passive:true});setTimeout(safety,1300);
+const counters=document.querySelectorAll('[data-count]');
+const cio=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){animate(e.target);cio.unobserve(e.target);}});},{threshold:.4});
+counters.forEach(c=>cio.observe(c));
+function animate(el){const target=parseFloat(el.dataset.count),dec=parseInt(el.dataset.dec||'0'),suf=el.dataset.suffix||'';
+  const dur=1300,t0=performance.now();
+  function step(t){const p=Math.min((t-t0)/dur,1),e=1-Math.pow(1-p,3);
+    el.textContent=(target*e).toFixed(dec)+suf;if(p<1)requestAnimationFrame(step);else el.textContent=target.toFixed(dec)+suf;}
+  requestAnimationFrame(step);}
+const lb=document.getElementById('lb'),lbimg=document.getElementById('lbimg'),lbx=document.getElementById('lbx');
+document.querySelectorAll('[data-img]').forEach(f=>f.addEventListener('click',()=>{lbimg.src=f.dataset.img;lb.classList.add('on');document.body.classList.add('lock');}));
+const close=()=>{lb.classList.remove('on');document.body.classList.remove('lock');};
+lbx.onclick=close;lb.onclick=e=>{if(e.target===lb)close();};
+addEventListener('keydown',e=>{if(e.key==='Escape')close();});
+</script>
+</body>
+</html>
